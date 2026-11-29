@@ -1,6 +1,19 @@
 # HealthNexus AI
 ## Healthcare System Performance, Capacity & Resource Intelligence
 
+## Run locally
+
+From the repository root, run these commands in PowerShell:
+
+```powershell
+Set-Location app
+if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }
+bun install
+bun run dev
+```
+
+Before starting the app, add your `DATABASE_URL` to `app/.env.local`. To enable live AI insights, also set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`. Keep `.env.local` private and do not commit it. When Vite starts, open [http://localhost:3000](http://localhost:3000).
+
 **Product blueprint | 10Alytics Global Hackathon 2026 | Version 1.0**
 
 > **Product in two paragraphs**  
