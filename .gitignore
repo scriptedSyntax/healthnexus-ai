@@ -1,0 +1,13 @@
+﻿# Local secrets and environment files
+**/.env*
+**/*.local
+**/.dev.vars
+
+# Generated files
+**/node_modules/
+**/.vercel/
+**/dist/
+**/dist-ssr/
+**/.output/
+**/coverage/
+*.log
